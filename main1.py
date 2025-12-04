@@ -1,0 +1,16 @@
+file = open("Text.txt", "r")
+print("Reading the first line...")
+print(file.readline())
+file.close()
+
+file = open("Text.txt", "r")
+print("\nReading multiple lines...")
+print(file.readlines())
+print(file.readlines())
+print(file.readlines())
+file.close()
+file = open("Text.txt", "r")
+print("Looping through the lines...")
+for line in file:
+    print(line)
+file.close()
